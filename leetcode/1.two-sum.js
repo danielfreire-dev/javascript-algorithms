@@ -66,24 +66,31 @@
  * @return {number[]}
  */
 var twoSum = function (nums, target) {
-  let hashmap = new Map();
+    let hashmap = new Map();
 
-  /* for (let i = 0; i < nums.length; i++) {
+    /* for (let i = 0; i < nums.length; i++) {
     hashmap[nums[i]] = i;
   } */
 
-  for (let i = 0; i < nums.length; i++) {
-    const diff = target - nums[i];
-    if (hashmap.has(diff)) {
-      return [hashmap.get(diff), i];
+    for (let i = 0; i < nums.length; i++) {
+        const diff = target - nums[i];
+        if (hashmap.has(diff)) {
+            return [hashmap.get(diff), i];
+        }
+        hashmap.set(nums[i], i);
     }
-    hashmap.set(nums[i], i);
-  }
-  return [];
+    return [];
 };
 
-var test = function(input){
-    let one=1
-    let two=2
-}
+var test = function (input) {
+    let one = 1;
+    let two = 2;
+    let three = 0;
+
+    if (one != two) {
+        console.log(three);
+        let check = Math.max(two, one);
+        let check = Math.min(one, three);
+    }
+};
 // @lc code=end
