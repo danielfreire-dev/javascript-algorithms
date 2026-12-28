@@ -81,4 +81,9 @@ var twoSum = function (nums, target) {
   }
   return [];
 };
+
+var test = function(input){
+    let one=1
+    let two=2
+}
 // @lc code=end
